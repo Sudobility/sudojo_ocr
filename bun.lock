@@ -24,8 +24,8 @@
       },
       "peerDependencies": {
         "@napi-rs/canvas": "*",
-        "@sudobility/sudojo_types": "^1.2.86",
-        "@sudobility/types": "^1.11.2",
+        "@sudobility/sudojo_types": "^1.2.87",
+        "@sudobility/types": "^1.11.3",
       },
       "optionalPeers": [
         "@napi-rs/canvas",

@@ -1,6 +1,6 @@
 {
   "name": "@sudobility/sudojo_ocr",
-  "version": "1.1.63",
+  "version": "1.1.64",
   "description": "OCR library for extracting Sudoku puzzles from images (Node.js; recognition via paddle_ocr)",
   "type": "module",
   "main": "./dist/index.js",
@@ -46,8 +46,8 @@
   "author": "Sudobility",
   "license": "BUSL-1.1",
   "peerDependencies": {
-    "@sudobility/sudojo_types": "^1.2.86",
-    "@sudobility/types": "^1.11.2"
+    "@sudobility/sudojo_types": "^1.2.87",
+    "@sudobility/types": "^1.11.3"
   },
   "peerDependenciesMeta": {
     "@napi-rs/canvas": {
